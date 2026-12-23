@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# MATLAB / Simulink (bo nho dem, tu sinh lai)
+slprj/
+*.slxc
+*.asv
+*.autosave
+matlab_prefs/
+*.log
+
+# File tu ghi khi chay (giu lai thu muc rong)
+DoAn/cosim_vuong_rl_phoihop/live/*
+!DoAn/cosim_vuong_rl_phoihop/live/.gitkeep
+DoAn/cosim_vuong_rl_phoihop/ra/*
+!DoAn/cosim_vuong_rl_phoihop/ra/.gitkeep
+DoAn/ketqua_gui/*
+!DoAn/ketqua_gui/.gitkeep
+DoAn/cosim_vuong_rl_phoihop/cosim_ao_ketqua.mat
+DoAn/cosim_vuong_rl_phoihop/cosim_newton_trace.mat
+DoAn/cosim_vuong_rl_phoihop/cosim_newton_metrics.json
+DoAn/cosim_vuong_rl_phoihop/cosim_torque.mat
+DoAn/cosim_vuong_rl_phoihop/cosim_torque.png
+DoAn/cosim_vuong_rl_phoihop/cosim_torque_summary.csv
+DoAn/cosim_vuong_rl_phoihop/thoi_gian_cac_buoc.txt
+DoAn/dean_yumi/_scene_*.xml
+results/

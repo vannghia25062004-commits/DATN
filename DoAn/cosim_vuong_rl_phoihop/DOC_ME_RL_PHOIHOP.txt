@@ -1,0 +1,11 @@
+BAN CHAY RL PHOI HOP (thu nghiem)  -  thu muc nay la ban sao cua cosim_vuong, KHONG anh huong ban goc.
+
+Khac biet duy nhat: camera_server.py lap ke hoach theo luat nhu cu, SAU DO chinh sach PPO phoi hop hai tay (rl_phoihop/models/ppo_s0.npz)
+tinh chinh toc do, do lech ngang, do nang cua tung tay. Ke hoach RL phai qua kiem tra gioi han khop / van toc / khe ho hai tay / ban;
+neu RL khong hoan thanh hoac khong qua kiem tra -> tu quay ve ke hoach luat (khong te hon ban cu).
+
+Cach chay: mo giao_dien_vuong.m nhu binh thuong (cua so "May chu camera BiFold" se in:
+   [RL phoi hop] DUNG ke hoach RL ...      hoac     [RL phoi hop] QUAY VE KE HOACH LUAT: <ly do>
+va live\planner_used.txt ghi ke hoach nao da dung).
+Muon chay luat thuan de so sanh: dat bien moi truong UR5E_PLANNER=luat truoc khi mo MATLAB.
+
